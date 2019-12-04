@@ -4,6 +4,6 @@ Comience con la Documentacion:
 
 * [[Entidades]]
 
-* Or, the more comprehensive [[Getting Started|Getting Started]] guide.
+* [[AccesoADatos]]
 
-* Quick start guide for using icons: [[Using Icons]]
+* [[Reportes]]
