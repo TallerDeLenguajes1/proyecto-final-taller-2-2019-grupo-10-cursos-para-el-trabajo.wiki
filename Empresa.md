@@ -1,0 +1,1 @@
+Genera los objetos tipo Empresa
