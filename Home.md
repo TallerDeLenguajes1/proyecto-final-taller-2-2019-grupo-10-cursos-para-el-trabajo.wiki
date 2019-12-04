@@ -1,6 +1,6 @@
 # Bienvenido a la Wiki del Sistema de Cursos de Capacitación para el Trabajo!
 
-Start at one of these places:
+Comience con la Documentacion:
 
 * [[Super Quick Start]]
 
