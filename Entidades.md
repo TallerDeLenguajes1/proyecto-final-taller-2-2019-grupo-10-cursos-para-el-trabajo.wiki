@@ -1,6 +1,7 @@
 # Entidades
-- Persona
-- Empleado
-- Empresa
-- Contratacion
-- Curso
+Entidades del proyecto:
+- [[Persona]]
+- [[Empleado]]
+- [[Empresa]]
+- [[Contratacion]]
+- [[Curso]]
