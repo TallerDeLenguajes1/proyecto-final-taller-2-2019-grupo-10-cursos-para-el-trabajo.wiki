@@ -2,7 +2,7 @@
 
 Comience con la Documentacion:
 
-* [[Super Quick Start]]
+* [[Entidades]]
 
 * Or, the more comprehensive [[Getting Started|Getting Started]] guide.
 
